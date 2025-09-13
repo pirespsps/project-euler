@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\c#\\projetos\\ProjectEuler\\project-euler\\ProjectEuler.csproj": {}
+    "D:\\c#\\projetos\\ProjectEuler\\ProjectEuler.csproj": {}
   },
   "projects": {
-    "D:\\c#\\projetos\\ProjectEuler\\project-euler\\ProjectEuler.csproj": {
+    "D:\\c#\\projetos\\ProjectEuler\\ProjectEuler.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\c#\\projetos\\ProjectEuler\\project-euler\\ProjectEuler.csproj",
+        "projectUniqueName": "D:\\c#\\projetos\\ProjectEuler\\ProjectEuler.csproj",
         "projectName": "ProjectEuler",
-        "projectPath": "D:\\c#\\projetos\\ProjectEuler\\project-euler\\ProjectEuler.csproj",
+        "projectPath": "D:\\c#\\projetos\\ProjectEuler\\ProjectEuler.csproj",
         "packagesPath": "C:\\Users\\User\\.nuget\\packages\\",
-        "outputPath": "D:\\c#\\projetos\\ProjectEuler\\project-euler\\obj\\",
+        "outputPath": "D:\\c#\\projetos\\ProjectEuler\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\User\\AppData\\Roaming\\NuGet\\NuGet.Config"
