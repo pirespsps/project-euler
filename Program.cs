@@ -10,7 +10,7 @@ namespace ProjectEuler
         static void Main(string[] args)
         {
 
-            Console.WriteLine("Resultado: " + Exercicio4.Exercicio());
+            Console.WriteLine("Resultado: " + Exercicio5.Exercicio());
 
         }
 
